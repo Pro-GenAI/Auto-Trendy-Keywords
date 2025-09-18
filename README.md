@@ -94,6 +94,3 @@ Use it at your own risk. The code is provided as is without any guarantees or wa
 	- Web page: https://pixabay.com/vectors/document-html-web-internet-public-98478/
 
 
-## :email: Contact
-For personal queries, please find my contact details here: [linktr.ee/prane.eth](https://linktr.ee/prane.eth)
-
